@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculadoraBhaskara.MainPage"
+             BackgroundColor="#595957">
+
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image Source="bhaskara_icon.png" HeightRequest="80" WidthRequest="80"
+                   HorizontalOptions="Center" Margin="0,10,0,0"/>
+
+            <Label Text="Calculadora de Fórmula de Bhaskara" FontSize="Large"
+                   HorizontalTextAlignment="Center" Margin="0,10,0,10"/>
+
+            <Image Source="bhaskaraf.png" HeightRequest="60"
+                   HorizontalOptions="Center" Margin="0,0,0,20"/>
+
+            <Label Text="Digite o coeficiente A: " FontSize="Medium"/>
+            <Entry x:Name="txA" Keyboard="Numeric" HorizontalOptions="Start"
+                       MaxLength="10" WidthRequest="100" TextColor="Black" Placeholder="1"/>
+
+            <Label Text="Digite o coeficiente B: " FontSize="Medium"/>
+            <Entry x:Name="txB" Keyboard="Numeric" HorizontalOptions="Start"
+                       MaxLength="10" WidthRequest="100" TextColor="Black" Placeholder="-5"/>
+
+            <Label Text="Digite o coeficiente C: " FontSize="Medium"/>
+            <Entry x:Name="txC" Keyboard="Numeric" HorizontalOptions="Start"
+                       MaxLength="10" WidthRequest="100" TextColor="Black" Placeholder="6"/>
+
+            <Button x:Name="btCalcular" Text="Calcular Raízes"
+                            HorizontalOptions="Center" Margin="10, 20, 10, 0" WidthRequest="200"
+                            Clicked="btCalcular_Clicked"/>
+
+            <Label Text="Delta: " FontSize="Large" TextColor="White" FontAttributes="Bold" Margin="0,20,0,0"/>
+            <Entry x:Name="txDelta" IsEnabled="False" HorizontalOptions="Start" Text=""/>
+
+            <Label Text="Raízes: " FontSize="Large" TextColor="White" FontAttributes="Bold"/>
+            <Entry x:Name="txResultado" IsEnabled="False" HorizontalOptions="Fill" Text=""/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+
+</ContentPage>
